@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page SIHAKER BPIP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #1a202c;
+            background-color: #f7fafc;
+        }
+        .hero-video-container {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: -2;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            z-index: -1;
+        }
+        .hero-content {
+            z-index: 1;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: #ef4444;
+            border-radius: 9999px;
+        }
+        .nav-link.active {
+            font-weight: 600;
+            color: #ef4444;
+            border-bottom: 2px solid #ef4444;
+        }
+        .card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+            border-radius: 0.5rem;
+            background-color: white;
+            padding: 1.5rem;
+        }
+        .page-content {
+            display: none;
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+        }
+        .page-content.active {
+            display: block;
+        }
+        .stat-card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 1px 3px rgba(0, 0, 0, 0.05);
+            border-radius: 0.5rem;
+            background-color: #ffffff;
+            padding: 2rem;
+            border-left: 4px solid #ef4444;
+        }
+        .icon {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 1rem;
+            background-color: #fef2f2;
+            color: #ef4444;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <header class="bg-white shadow-md fixed w-full z-50">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center">
+                <div class="w-10 h-10 rounded-full bg-red-500 flex items-center justify-center text-white font-bold text-lg">B</div>
+                <span class="ml-3 text-lg font-bold text-gray-800 hidden md:block">Badan Pembinaan Ideologi Pancasila</span>
+            </div>
+            <div class="flex-grow flex justify-center space-x-6 md:space-x-10">
+                <a href="#beranda" class="nav-link text-gray-600 hover:text-red-500 py-2 transition duration-300 ease-in-out active">Beranda</a>
+                <a href="#tentang" class="nav-link text-gray-600 hover:text-red-500 py-2 transition duration-300 ease-in-out">Tentang</a>
+                <a href="#kerjasama" class="nav-link text-gray-600 hover:text-red-500 py-2 transition duration-300 ease-in-out">Kerja Sama</a>
+                <a href="#publikasi" class="nav-link text-gray-600 hover:text-red-500 py-2 transition duration-300 ease-in-out">Publikasi</a>
+                <a href="#mitra" class="nav-link text-gray-600 hover:text-red-500 py-2 transition duration-300 ease-in-out">Mitra</a>
+                <a href="#kontak" class="nav-link text-gray-600 hover:text-red-500 py-2 transition duration-300 ease-in-out">Kontak & Layanan</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#ajukan-kerjasama" class="navigate-link bg-red-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-red-600 transition duration-300 ease-in-out">Ajukan Kerja Sama</a>
+                <a href="#login" class="nav-link text-red-500 px-5 py-2 rounded-full font-semibold hover:text-red-600 transition duration-300 ease-in-out">Masuk</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="h-20 md:h-24"></div>
+
+    <main>
+        <section id="beranda" class="page-content active">
+            <div class="hero-video-container">
+                <video autoplay muted loop class="hero-video">
+                    <source src="https://www.pexels.com/download/video/6192775/" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="hero-overlay"></div>
+                <div class="hero-content bg-black bg-opacity-30 p-8 md:p-12 rounded-lg max-w-4xl mx-auto backdrop-blur-sm">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight tracking-wide">
+                        Sistem Informasi Hubungan Antar Lembaga dan Kerja Sama
+                    </h1>
+                    <p class="mt-4 text-lg md:text-xl lg:text-2xl font-light">
+                        Membangun Kolaborasi Strategis untuk Penguatan Pembinaan Ideologi Pancasila
+                    </p>
+                    <div class="mt-8 flex justify-center space-x-4">
+                        <a href="#ajukan-kerjasama" class="navigate-link bg-white hover:bg-gray-200 text-gray-800 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105">
+                            Ajukan Kerja Sama
+                        </a>
+                        <a href="#kerjasama" class="navigate-link bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 ease-in-out transform hover:scale-105">
+                            Telusuri Kerja Sama Kami
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="container mx-auto px-6 py-12 md:py-16">
+                <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Bidang Kerja Sama Kami</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="card hover:shadow-xl transition-shadow duration-300 transform hover:translate-y-[-5px]">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-700 mb-2">Kerja Sama Daerah</h3>
+                        <p class="text-gray-600">Kolaborasi dengan pemerintah daerah untuk penguatan Pembinaan Ideologi Pancasila di seluruh wilayah Indonesia.</p>
+                    </div>
+                    <div class="card hover:shadow-xl transition-shadow duration-300 transform hover:translate-y-[-5px]">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-1 4h1m-1 4h1m-3-13h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V9a2 2 0 012-2z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-700 mb-2">Kerja Sama Pusat</h3>
+                        <p class="text-gray-600">Kemitraan strategis dengan kementerian/Lembaga dan instansi pusat untuk sinergi nasional dan Implementasi Pembinaan Ideologi Pancasila.</p>
+                    </div>
+                    <div class="card hover:shadow-xl transition-shadow duration-300 transform hover:translate-y-[-5px]">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a4 4 0 014-4h12a4 4 0 014 4v1z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-700 mb-2">Kerja Sama Orsospol</h3>
+                        <p class="text-gray-600">Kerja sama dengan organisasi masyarakat, sosial, dan politik untuk menyebarkan nilai-nilai luhur Pancasila secara luas.</p>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <h2 class="text-3xl font-bold text-gray-800 section-title mb-8 mx-auto w-fit">Statistik Ringkas</h2>
+                    <div class="grid md:grid-cols-3 gap-8 text-center">
+                        <div class="stat-card">
+                            <p class="text-4xl md:text-5xl font-extrabold text-red-500">300+</p>
+                            <p class="text-gray-600 font-medium mt-2">Kerja Sama Aktif</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="text-4xl md:text-5xl font-extrabold text-red-500">50+</p>
+                            <p class="text-gray-600 font-medium mt-2">Mitra Strategis</p>
+                        </div>
+                        <div class="stat-card">
+                            <p class="text-4xl md:text-5xl font-extrabold text-red-500">30+ </p>
+                            <p class="text-gray-600 font-medium mt-2">MoU/PKS per Tahun</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Publikasi Terbaru</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="card hover:shadow-xl transition-shadow duration-300 transform hover:translate-y-[-5px]">
+                            <div class="w-full h-40 flex items-center justify-center rounded-lg mb-4 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/7414284/pexels-photo-7414284.jpeg" alt="Deskripsi foto" class="w-full h-full object-cover">
+                            </div>
+                            <h3 class="text-lg font-semibold text-gray-700">BPIP dan ANRI Jalin Kerja Sama strategis</h3>
+                            <p class="text-gray-500 text-sm mt-2">21 Agustus 2025</p>
+                            <a href="#" class="block mt-4 text-red-500 hover:text-red-600 font-medium">Baca Selengkapnya &rarr;</a>
+                        </div>
+                        <div class="card hover:shadow-xl transition-shadow duration-300 transform hover:translate-y-[-5px]">
+                            <div class="w-full h-40 flex items-center justify-center rounded-lg mb-4 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/1709003/pexels-photo-1709003.jpeg" alt="Deskripsi foto" class="w-full h-full object-cover">
+                            </div>
+                            <h3 class="text-lg font-semibold text-gray-700">BPIP dan Kementerian Agama Laksanakan Tindak Lanjut Kerja Sama Pembinaan Ideologi</h3>
+                            <p class="text-gray-500 text-sm mt-2">2 Oktober 2025</p>
+                            <a href="#" class="block mt-4 text-red-500 hover:text-red-600 font-medium">Baca Selengkapnya &rarr;</a>
+                        </div>
+                        <div class="card hover:shadow-xl transition-shadow duration-300 transform hover:translate-y-[-5px]">
+                            <div class="w-full h-40 flex items-center justify-center rounded-lg mb-4 overflow-hidden">
+                                <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg" alt="Deskripsi foto" class="w-full h-full object-cover">
+                            </div>
+                            <h3 class="text-lg font-semibold text-gray-700">Rangkuman Capaian Direktorat Hubungan Antar Lembaga dan Kerja Sama BPIP Triwulan II 2025</h3>
+                            <p class="text-gray-500 text-sm mt-2">15 Agustus 2025</p>
+                            <a href="#" class="block mt-4 text-red-500 hover:text-red-600 font-medium">Baca Selengkapnya &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12">
+                    <h2 class="text-3xl font-bold text-gray-800 section-title mb-8 mx-auto w-fit">Mitra Strategis Kami</h2>
+                    <div class="grid md:grid-cols-5 gap-4">
+                        <div class="card p-4 text-center">
+                            <h4 class="font-semibold text-gray-700">ANRI</h4>
+                        </div>
+                        <div class="card p-4 text-center">
+                            <h4 class="font-semibold text-gray-700">Kemendagri</h4>
+                        </div>
+                        <div class="card p-4 text-center">
+                            <h4 class="font-semibold text-gray-700">Kemenag</h4>
+                        </div>
+                        <div class="card p-4 text-center hidden md:block">
+                            <h4 class="font-semibold text-gray-700">Kemendikdasmen</h4>
+                        </div>
+                        <div class="card p-4 text-center hidden md:block">
+                            <h4 class="font-semibold text-gray-700">Mitra Srategis Lainnya</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tentang" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Tentang Kami</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-gray-700 mb-2">Dasar Hukum</h3>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li><b>Peraturan Presiden Nomor 7 Tahun 2018</b> tentang Badan Pembinaan Ideologi Pancasila</li>
+                        <li><b>Peraturan BPIP Nomor 6 Tahun 2021</b> tentang Tata Cara Kerja Sama Pembinaan Ideologi Pancasila</li>
+                        <li><b>Peraturan BPIP Nomor 1 Tahun 2020</b> tentang Organisasi dan Tata Kerja BPIP</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-semibold text-gray-700 mb-2">Ruang Lingkup Kerja Sama</h3>
+                    <p class="text-gray-600">Membangun Kolaborasi, Menguatkan Pancasila</p>
+                    <p class="text-gray-600 mt-2">Pancasila adalah fondasi utama bangsa kita. Untuk memastikan nilainya tetap hidup dan relevan, Badan Pembinaan Ideologi Pancasila (BPIP) secara proaktif menjalin kerja sama strategis dengan berbagai pihak. Kolaborasi ini tidak hanya sekadar formalitas, melainkan sebuah komitmen bersama untuk menjaga dan membumikan Pancasila dalam setiap aspek kehidupan.</p>
+                    <p class="text-gray-600 mt-2">Kami membuka pintu kerja sama yang diatur oleh Peraturan BPIP No. 6 Tahun 2021 dengan fokus pada empat bidang utama:</p>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li><b>Pendidikan dan Pelatihan:</b> Kami berkolaborasi untuk merancang kurikulum dan program pelatihan yang inspiratif, memastikan generasi muda memahami Pancasila tidak hanya sebagai teori, tetapi juga sebagai pedoman hidup.</li>
+                        <li><b>Riset dan Pengembangan:</b> Bersama para akademisi dan peneliti, kami melakukan kajian mendalam untuk memahami tantangan ideologi masa kini, lalu merumuskan solusi inovatif yang sesuai dengan dinamika masyarakat.</li>
+                        <li><b>Sosialisasi dan Diseminasi:</b> Kami bekerja sama untuk menyebarkan nilai-nilai Pancasila melalui berbagai platform modern, mulai dari media digital hingga kegiatan komunitas, menjangkau seluruh lapisan masyarakat dengan cara yang kreatif dan mudah dipahami.</li>
+                        <li><b>Penguatan Kelembagaan:</b> Melalui pertukaran keahlian dan pengetahuan, kami meningkatkan kapasitas internal BPIP agar dapat bekerja lebih efektif, transparan, dan profesional dalam menjalankan tugas negara.</li>
+                    </ul>
+                    <p class="text-gray-600 mt-4">Kerja sama ini melibatkan instansi pemerintah, sektor swasta, lembaga pendidikan, dan organisasi masyarakat. Upaya kolaboratif ini merupakan langkah konkret untuk menjadikan Pancasila sebagai ideologi yang tangguh dan abadi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kerjasama" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Kerja Sama Aktif</h2>
+            <div class="card p-8">
+                <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 space-y-4 md:space-y-0">
+                    <h3 class="text-xl font-semibold text-gray-700">Daftar Kerja Sama</h3>
+                    <div class="flex items-center space-x-4">
+                        <input type="text" placeholder="Cari..." class="px-4 py-2 border rounded-full">
+                        <select class="px-4 py-2 border rounded-full">
+                            <option>Kategori</option>
+                        </select>
+                        <select class="px-4 py-2 border rounded-full">
+                            <option>Tahun</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full leading-normal">
+                        <thead>
+                            <tr>
+                                <th class="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                                    Mitra
+                                </th>
+                                <th class="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                                    Judul Kerja Sama
+                                </th>
+                                <th class="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                                    Tahun
+                                </th>
+                                <th class="px-5 py-3 border-b-2 border-gray-200 bg-gray-100 text-left text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                                    Status
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">Badan Nasional Penanggulangan Terorisme</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">Pencegahan Radikalisme</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">2023</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm"><span class="bg-green-100 text-green-800 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Aktif</span></td>
+                            </tr>
+                            <tr>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">Komisi Pemilihan Umum</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">Penguatan Demokrasi</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">2024</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm"><span class="bg-green-100 text-green-800 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Aktif</span></td>
+                                 </tr>
+                            <tr>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">Badan Riset dan Inovasi Nasional</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">Riset, penelitian, dan kajian terkait Pancasila dan keutuhan Negara Kesatuan Republik Indonesia</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm">2024</td>
+                                <td class="px-5 py-5 border-b border-gray-200 bg-white text-sm"><span class="bg-green-100 text-green-800 text-xs font-medium mr-2 px-2.5 py-0.5 rounded-full">Aktif</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="publikasi" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Publikasi</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <h3 class="text-xl font-semibold mb-2">Galeri</h3>
+                    <div class="w-full h-40 flex items-center justify-center rounded-lg mb-4 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/12719300/pexels-photo-12719300.jpeg" alt="Galeri" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-gray-600">Kumpulan foto dan video kegiatan kerja sama.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-xl font-semibold mb-2">Berita</h3>
+                    <div class="w-full h-40 flex items-center justify-center rounded-lg mb-4 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/2121639/pexels-photo-2121639.jpeg" alt="Berita" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-gray-600">Artikel, capaian, dan siaran pers terbaru.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-xl font-semibold mb-2">Laporan</h3>
+                    <div class="w-full h-40 flex items-center justify-center rounded-lg mb-4 overflow-hidden">
+                        <img src="https://images.pexels.com/photos/6710972/pexels-photo-6710972.jpeg" alt="Laporan" class="w-full h-full object-cover">
+                    </div>
+                    <p class="text-gray-600">Ringkasan laporan dan dokumen publik.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="mitra" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Mitra</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card text-center">
+                    <h3 class="text-lg font-semibold mb-2">Arsip Nasional Republik Indonesia</h3>
+                    <p class="text-sm text-gray-600">Kolaborasi dalam pengarsipan dan pelestarian dokumen sejarah kebangsaan terkait Pancasila.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-lg font-semibold mb-2">Kementerian Dalam Negeri</h3>
+                    <p class="text-sm text-gray-600">Sinergi dalam pembinaan dan implementasi nilai-nilai Pancasila di lingkup pemerintahan daerah.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-lg font-semibold mb-2">Kementerian Agama</h3>
+                    <p class="text-sm text-gray-600">Kerja sama untuk memperkuat nilai-nilai Pancasila di sektor pendidikan dan kehidupan beragama.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-lg font-semibold mb-2">Kementerian Pendidikan Dasar dan Menengah</h3>
+                    <p class="text-sm text-gray-600">Kemitraan strategis dalam perumusan kurikulum dan materi pembelajaran Pancasila di sekolah.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-lg font-semibold mb-2">Kementerian Hukum dan Hak Asasi Manusia</h3>
+                    <p class="text-sm text-gray-600">Kolaborasi dalam perumusan kebijakan yang mencerminkan nilai-nilai Pancasila, khususnya di bidang hukum.</p>
+                </div>
+                <div class="card text-center">
+                    <h3 class="text-lg font-semibold mb-2">Mitra Lainnya</h3>
+                    <p class="text-sm text-gray-600">Informasi tentang mitra strategis lain akan segera ditambahkan.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Kontak & Layanan</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-semibold mb-2">Formulir Kontak</h3>
+                    <p class="text-gray-600 mb-4">Sampaikan pertanyaan, saran, atau masukan Anda melalui formulir di bawah ini.</p>
+                    <form>
+                        <input type="text" placeholder="Nama Lengkap" class="w-full px-4 py-2 rounded-lg border mb-3">
+                        <input type="email" placeholder="Email" class="w-full px-4 py-2 rounded-lg border mb-3">
+                        <textarea placeholder="Pesan Anda" class="w-full px-4 py-2 rounded-lg border h-32 mb-4"></textarea>
+                        <button type="submit" class="bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-8 rounded-full transition duration-300">Kirim</button>
+                    </form>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-semibold mb-2">Aduan Masyarakat</h3>
+                    <p class="text-gray-600">Sampaikan aduan atau laporan terkait BPIP melalui kanal resmi yang disediakan.</p>
+                    <p class="text-gray-600 mt-4 font-bold">Layanan Aduan:</p>
+                    <ul class="list-disc list-inside mt-2">
+                        <li>Telepon: (021) 1234567</li>
+                        <li>Email: aduan@bpip.go.id</li>
+                        <li>(Informasi lebih lanjut)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="ajukan-kerjasama" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Ajukan Kerja Sama</h2>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Form Pengajuan</h3>
+                <p class="text-gray-600 mb-4">Isi formulir di bawah ini untuk memulai proses pengajuan kerja sama dengan BPIP.</p>
+                <form>
+                    <input type="text" placeholder="Nama Institusi/Organisasi" class="w-full px-4 py-2 rounded-lg border mb-3">
+                    <input type="text" placeholder="Jenis Kerja Sama" class="w-full px-4 py-2 rounded-lg border mb-3">
+                    <input type="text" placeholder="Kontak" class="w-full px-4 py-2 rounded-lg border mb-3">
+                    <textarea placeholder="Deskripsi Singkat" class="w-full px-4 py-2 rounded-lg border h-32 mb-4"></textarea>
+
+                    <h3 class="text-xl font-semibold mb-2">Unggah Dokumen</h3>
+                    <p class="text-gray-600 mb-4">Silakan unggah dokumen pendukung seperti proposal atau surat pengantar. (pdf, docx)</p>
+                    <input type="file" class="w-full mb-4">
+
+                    <h3 class="text-xl font-semibold mb-2">Alur Proses</h3>
+                    <p class="text-gray-600 mb-4">Berikut adalah tahapan yang akan dilalui setelah pengajuan Anda diterima:</p>
+                    <ul class="list-decimal list-inside text-gray-600">
+                        <li>Penerimaan dan Verifikasi Dokumen</li>
+                        <li>Peninjauan oleh Tim Internal</li>
+                        <li>Notifikasi Status Pengajuan</li>
+                        <li>Rapat Pembahasan Lanjutan (jika lolos)</li>
+                    </ul>
+                    <button type="submit" class="bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-8 rounded-full mt-6 transition duration-300">Ajukan</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="login" class="page-content container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-gray-800 section-title mb-8">Masuk</h2>
+            <div class="flex justify-center items-center">
+                <div class="card max-w-lg w-full">
+                    <h3 class="text-2xl font-semibold text-gray-700 mb-4 text-center">Masuk ke SIHAKER</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label for="username" class="block text-gray-700 font-medium mb-2">Username</label>
+                            <input type="text" id="username" class="w-full px-4 py-2 rounded-lg border focus:outline-none focus:ring-2 focus:ring-red-500">
+                        </div>
+                        <div class="mb-6">
+                            <label for="password" class="block text-gray-700 font-medium mb-2">Kata Sandi</label>
+                            <input type="password" id="password" class="w-full px-4 py-2 rounded-lg border focus:outline-none focus:ring-2 focus:ring-red-500">
+                        </div>
+                        <button type="submit" class="w-full bg-red-500 hover:bg-red-600 text-white font-bold py-3 px-8 rounded-full transition duration-300">Masuk</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-gray-800 text-gray-300 py-10">
+            <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">BPIP</h3>
+                    <p class="text-sm">Jl. Veteran III No.16, Gambir, Kec. Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10110</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="#tentang" class="navigate-link hover:text-red-400">Tentang</a></li>
+                        <li><a href="#kerjasama" class="navigate-link hover:text-red-400">Kerja Sama</a></li>
+                        <li><a href="#publikasi" class="navigate-link hover:text-red-400">Publikasi</a></li>
+                        <li><a href="#ajukan-kerjasama" class="navigate-link hover:text-red-400">Ajukan Kerja Sama</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">Media Sosial</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-red-400">FB</a>
+                        <a href="#" class="hover:text-red-400">TW</a>
+                        <a href="#" class="hover:text-red-400">IG</a>
+                        <a href="#" class="hover:text-red-400">YT</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold text-white mb-4">Copyright</h3>
+                    <p class="text-sm">&copy; Prototipe Latsar Bayu Aditya Pradana</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('.nav-link, .navigate-link');
+            const pages = document.querySelectorAll('.page-content');
+
+            function showPage(pageId) {
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+
+                const targetPage = document.querySelector(pageId);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                }
+            }
+
+            function setActiveLink(linkId) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === linkId) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const pageId = link.getAttribute('href');
+                    showPage(pageId);
+                    setActiveLink(pageId);
+                    history.pushState(null, '', pageId);
+                });
+            });
+
+            function handleInitialLoad() {
+                const initialPageId = window.location.hash || '#beranda';
+                showPage(initialPageId);
+                setActiveLink(initialPageId);
+            }
+
+            window.addEventListener('popstate', handleInitialLoad);
+            handleInitialLoad();
+        });
+    </script>
+</body>
+</html>
